@@ -1,9 +1,10 @@
 # (Slim) Fork of LeatrixPlus for WotLK (3.3.5)
 
 > [!WARNING]
+> **Work in Progress!**\
 > Only for **`enUS`** localization
 
-This fork finalized backport to version "3.3.5", modularizes features, but instead removes some (list below).
+This fork finalized backport to version "3.3.5", modularizes features, but instead removes some (list below)
 
 <sup>Made with the help of AI.</sup>
 
